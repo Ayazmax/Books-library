@@ -16,7 +16,7 @@ class _ViewBooksScreenState extends ConsumerState<ViewBooksScreen> {
   List<Map<String, dynamic>> _books = [];
   List<Map<String, dynamic>> _filteredBooks = [];
   String? token;
-  TextEditingController _searchController = TextEditingController(); 
+  final TextEditingController _searchController = TextEditingController(); 
 
    @override
   void didChangeDependencies() {

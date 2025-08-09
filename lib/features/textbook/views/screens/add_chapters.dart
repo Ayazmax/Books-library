@@ -18,7 +18,7 @@ class _AddChaptersScreenState extends ConsumerState<AddChaptersScreen> {
   List<Map<String, dynamic>> _chapters = []; 
   String? token;
   String? selectedBook;
-  TextEditingController _chapterTitleController = TextEditingController();
+  final TextEditingController _chapterTitleController = TextEditingController();
 
   @override
   void didChangeDependencies() {

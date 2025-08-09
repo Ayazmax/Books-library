@@ -1,6 +1,5 @@
 import 'package:path/path.dart';
 import 'package:sqflite_common/sqflite.dart';
-import 'package:sqflite_common/sqlite_api.dart';
 
 class DatabaseHelper {
   static final DatabaseHelper _instance = DatabaseHelper._internal();
